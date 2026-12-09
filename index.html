@@ -116,7 +116,7 @@
 
       <!-- social links -->
       <div class="social-links">
-        <a class="social-btn" href="mailto:zzh76@whut.edu.cn">
+        <a class="social-btn js-email" href="mailto:zzh76@whut.edu.cn" data-email="zzh76@whut.edu.cn" title="点击复制邮箱地址">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           Email
         </a>
@@ -341,7 +341,7 @@
         <div class="contact-card">
           <div class="contact-row">
             <span class="contact-label">Email</span>
-            <a href="mailto:zzh76@whut.edu.cn">zzh76@whut.edu.cn</a>
+            <a class="js-email" href="mailto:zzh76@whut.edu.cn" data-email="zzh76@whut.edu.cn" title="点击复制邮箱地址">zzh76@whut.edu.cn</a>
           </div>
           <div class="contact-row">
             <span class="contact-label">Hometown</span>
@@ -366,6 +366,8 @@
 
     </main>
   </div>
+
+  <div id="email-toast" class="email-toast" role="status" aria-live="polite"></div>
 
   <script src="assets/js/main.js" defer></script>
 </body>

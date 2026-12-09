@@ -319,6 +319,26 @@ hr.unseen-section-divider { border: none; margin: 34px 0; }
 }
 .social-btn svg { width: 15px; height: 15px; flex-shrink: 0; }
 
+.email-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 80;
+  transform: translate(-50%, 10px);
+  opacity: 0;
+  pointer-events: none;
+  padding: 9px 15px;
+  border-radius: 4px;
+  background: var(--text);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  letter-spacing: .02em;
+  box-shadow: 0 8px 24px -14px rgba(0, 0, 0, .45);
+  transition: opacity .2s var(--ease), transform .2s var(--ease);
+}
+.email-toast.is-visible { opacity: 1; transform: translate(-50%, 0); }
+
 /* ---------- Section headings ---------- */
 .section-title {
   font-family: var(--font-hand);

@@ -51,6 +51,38 @@
     });
   }
 
+  /* ---------- email: copy address with visible feedback ---------- */
+  var toast = doc.getElementById('email-toast');
+  var toastTimer;
+
+  function showEmailToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('is-visible');
+    }, 2600);
+  }
+
+  function copyEmail(email) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(function () {
+        showEmailToast('邮箱已复制：' + email);
+      }).catch(function () {
+        showEmailToast('邮箱：' + email);
+      });
+    } else {
+      showEmailToast('邮箱：' + email);
+    }
+  }
+
+  Array.prototype.forEach.call(doc.querySelectorAll('.js-email'), function (link) {
+    link.addEventListener('click', function () {
+      copyEmail(link.getAttribute('data-email') || 'zzh76@whut.edu.cn');
+    });
+  });
+
   /* ---------- reveal on scroll ---------- */
   var targets = doc.querySelectorAll(
     '.bio-section, .social-links, .edu-item, .grade-card, .project-item,' +
