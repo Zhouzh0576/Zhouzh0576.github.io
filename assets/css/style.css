@@ -692,7 +692,7 @@ hr.unseen-section-divider { border: none; margin: 34px 0; }
   .bio-avatar img { width: 104px; height: 104px; }
 
   .project-item { flex-direction: column; gap: 14px; }
-  .thumb { width: 100%; max-width: 300px; aspect-ratio: 300 / 190; max-height: none; }
+  .thumb { width: 100%; max-width: none; aspect-ratio: 300 / 190; max-height: none; align-self: stretch; }
 
   .skill-grid { grid-template-columns: 1fr; }
 
